@@ -1,0 +1,19 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1000" d:DesignHeight="600"
+        x:Class="AvaloniaTest.MainWindow"
+		xmlns:vm="using:AvaloniaTest.ViewModels"
+        Title="AvaloniaTest">
+
+	<Grid RowDefinitions="Auto, *">
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+			<Button Content="Users" Click="OnUsersClick" Margin="10"/>
+			<Button Content="Items" Click="OnItemsClick" Margin="10"/>
+			<Button Content="Busket" Click="OnBusketClick" Margin="10"/>
+		</StackPanel>
+
+		<ContentControl Name="MainContentControl" Grid.Row="1" Margin="10"/>
+	</Grid>
+</Window>

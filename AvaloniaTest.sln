@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvaloniaTest", "AvaloniaTest.csproj", "{071A1BC1-F449-43AC-A862-D861F22B07C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{071A1BC1-F449-43AC-A862-D861F22B07C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{071A1BC1-F449-43AC-A862-D861F22B07C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{071A1BC1-F449-43AC-A862-D861F22B07C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{071A1BC1-F449-43AC-A862-D861F22B07C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F5A5BC7-91DA-4F11-AA7B-CD8E13DFA3BD}
+	EndGlobalSection
+EndGlobal

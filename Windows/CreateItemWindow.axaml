@@ -1,0 +1,19 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="AvaloniaTest.Windows.CreateItemWindow"
+        Title="Товар" Width="400" Height="250"
+        WindowStartupLocation="CenterOwner"
+		x:DataType="vm:ItemsViewModel"
+		xmlns:vm="using:AvaloniaTest.ViewModels">
+	
+	<Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto">
+		<TextBlock Grid.Row="0" Text="Название" Margin="5"/>
+		<TextBox Grid.Row="1" Name="name" Margin="5"/>
+
+		<TextBlock Grid.Row="2" Text="Цена" Margin="5"/>
+		<TextBox Grid.Row="3" Name="price" Margin="5"/>
+		
+		<TextBlock Grid.Row="4" Name="error" Margin="5"/>
+		<Button Grid.Row="5" Content="Сохранить" Click="Button_Click" Margin="5" HorizontalAlignment="Stretch"/>
+	</Grid>
+</Window>

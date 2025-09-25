@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\windows\\createbusketwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:windows\\createbusketwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\viewmodels\\busketviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:viewmodels\\busketviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\itemsview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\itemsview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\usersview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\usersview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\busketview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\busketview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\itemsview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\itemsview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\windows\\createuserwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:windows\\createuserwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\windows\\createbusketwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:windows\\createbusketwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\windows\\createuserwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:windows\\createuserwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\windows\\createitemwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:windows\\createitemwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\windows\\createitemwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:windows\\createitemwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\busketview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\busketview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\views\\usersview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:views\\usersview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\data\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:data\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\viewmodels\\itemsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:viewmodels\\itemsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gilaz\\AppData\\Local\\Temp\\.vsdbgsrc\\cd4e9790a6079bb933ce359f927e691941d96186e887d51eede58bd6e0082f83\\Dispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|c:\\users\\gilaz\\source\\repos\\avaloniatest\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{071A1BC1-F449-43AC-A862-D861F22B07C9}|AvaloniaTest.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1899577083:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateUserWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateUserWindow.axaml",
+              "RelativeDocumentMoniker": "Windows\\CreateUserWindow.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateUserWindow.axaml",
+              "RelativeToolTip": "Windows\\CreateUserWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T20:14:55.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\MainWindow.axaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:41:15.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BusketViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\ViewModels\\BusketViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\BusketViewModel.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\ViewModels\\BusketViewModel.cs",
+              "RelativeToolTip": "ViewModels\\BusketViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:13:08.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:12:14.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateBusketWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateBusketWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Windows\\CreateBusketWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateBusketWindow.axaml.cs",
+              "RelativeToolTip": "Windows\\CreateBusketWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:15:33.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T16:12:21.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateBusketWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateBusketWindow.axaml",
+              "RelativeDocumentMoniker": "Windows\\CreateBusketWindow.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateBusketWindow.axaml",
+              "RelativeToolTip": "Windows\\CreateBusketWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T20:42:25.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ItemsView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\ItemsView.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\ItemsView.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\ItemsView.axaml.cs",
+              "RelativeToolTip": "Views\\ItemsView.axaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAnwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:09:41.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\UsersView.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\UsersView.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\UsersView.axaml.cs",
+              "RelativeToolTip": "Views\\UsersView.axaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAvwBUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:09:11.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemsView.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\ItemsView.axaml",
+              "RelativeDocumentMoniker": "Views\\ItemsView.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\ItemsView.axaml",
+              "RelativeToolTip": "Views\\ItemsView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T20:09:42.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BusketView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\BusketView.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\BusketView.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\BusketView.axaml.cs",
+              "RelativeToolTip": "Views\\BusketView.axaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAArwBQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:10:00.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateUserWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateUserWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Windows\\CreateUserWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateUserWindow.axaml.cs",
+              "RelativeToolTip": "Windows\\CreateUserWindow.axaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:14:55.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateItemWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateItemWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Windows\\CreateItemWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateItemWindow.axaml.cs",
+              "RelativeToolTip": "Windows\\CreateItemWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:15:11.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateItemWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateItemWindow.axaml",
+              "RelativeDocumentMoniker": "Windows\\CreateItemWindow.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Windows\\CreateItemWindow.axaml",
+              "RelativeToolTip": "Windows\\CreateItemWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T20:15:11.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BusketView.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\BusketView.axaml",
+              "RelativeDocumentMoniker": "Views\\BusketView.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\BusketView.axaml",
+              "RelativeToolTip": "Views\\BusketView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T20:10:00.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UsersView.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\UsersView.axaml",
+              "RelativeDocumentMoniker": "Views\\UsersView.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Views\\UsersView.axaml",
+              "RelativeToolTip": "Views\\UsersView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-23T20:09:12.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\Role.cs",
+              "RelativeDocumentMoniker": "Data\\Role.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\Role.cs",
+              "RelativeToolTip": "Data\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:59:25.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\App.axaml",
+              "RelativeDocumentMoniker": "App.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\App.axaml",
+              "RelativeToolTip": "App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T19:43:48.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\App.axaml.cs",
+              "RelativeDocumentMoniker": "App.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\App.axaml.cs",
+              "RelativeToolTip": "App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T13:22:10.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\Item.cs",
+              "RelativeDocumentMoniker": "Data\\Item.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\Item.cs",
+              "RelativeToolTip": "Data\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T21:05:03.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ItemsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\ViewModels\\ItemsViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ItemsViewModel.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\ViewModels\\ItemsViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ItemsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:11:32.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\User.cs",
+              "RelativeDocumentMoniker": "Data\\User.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\User.cs",
+              "RelativeToolTip": "Data\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T13:12:16.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Dispatcher.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\AppData\\Local\\Temp\\.vsdbgsrc\\cd4e9790a6079bb933ce359f927e691941d96186e887d51eede58bd6e0082f83\\Dispatcher.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\cd4e9790a6079bb933ce359f927e691941d96186e887d51eede58bd6e0082f83\\Dispatcher.cs",
+              "ToolTip": "C:\\Users\\gilaz\\AppData\\Local\\Temp\\.vsdbgsrc\\cd4e9790a6079bb933ce359f927e691941d96186e887d51eede58bd6e0082f83\\Dispatcher.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\cd4e9790a6079bb933ce359f927e691941d96186e887d51eede58bd6e0082f83\\Dispatcher.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAUwOUAAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:28:38.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\AvaloniaTest\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIA0wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T20:06:15.13Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 461,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="AvaloniaTest.Windows.CreateUserWindow"
+        Title="Редактирование пользователя"
+		x:DataType="vm:MainWindowViewModel"
+		xmlns:vm="using:AvaloniaTest.ViewModels">
+
+	<Grid RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto">
+		<TextBlock Grid.Row="0" Text="ФИО"/>
+		<TextBox Grid.Row="1" Name="name"/>
+
+		<TextBlock Grid.Row="2" Text="Номер телефона"/>
+		<TextBox Grid.Row="3" Name="phonenumber"/>
+
+		<TextBlock Grid.Row="4" Text="Описание"/>
+		<TextBox Grid.Row="5" Name="description"/>
+
+		<TextBlock Grid.Row="6" Text="Роль"/>
+		<ComboBox Grid.Row="7" Name="RolesCombox" ItemsSource="{Binding role}">
+			<ComboBox.ItemTemplate>
+				<DataTemplate>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock Text="{Binding IdRole}"/>
+						<TextBlock Text="."/>
+						<TextBlock Text="{Binding Name}"/>
+					</StackPanel>
+				</DataTemplate>
+			</ComboBox.ItemTemplate>
+		</ComboBox>
+
+		<TextBlock Grid.Row="8" Name="error" Margin="5"/>
+		<Button Content="Сохранить" Grid.Row="9" Click="Button_Click" Margin="10"/>
+	</Grid>
+</Window>
